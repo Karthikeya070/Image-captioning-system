@@ -1,0 +1,14 @@
+# TensorFlow and Keras (Keras is included with TensorFlow)
+tensorflow>=2.12.0,<2.14.0
+
+# Streamlit for web apps
+streamlit>=1.25.0,<2.0.0
+
+# Pillow for image processing
+Pillow>=10.0.0,<11.0.0
+
+# Google Translate API client
+googletrans==4.0.0rc1
+
+# OpenCV for computer vision
+opencv-python>=4.8.0,<5.0.0
